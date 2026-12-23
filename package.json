@@ -21,7 +21,7 @@
     "eslint": "^9.39.1",
     "lefthook": "^2.0.3",
     "markdownlint-cli2": "^0.18.1",
-    "npm-check-updates": "^19.1.2",
+    "npm-check-updates": "^19.6.6",
     "prettier": "^3.6.2",
     "tsup": "8.5.0",
     "typedoc": "^0.28.14",
